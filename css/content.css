@@ -135,6 +135,8 @@
 .feature-block { margin: 2.2rem 0; }
 .feature-block .feature-subsection-title { margin-top: 0; }
 .feature-block-text { font-size: 1.05rem; line-height: 1.9; color: var(--text); margin: 0.5rem 0 1.1rem; }
+/* 正文中的弱化说明文字（折叠卡内注释、括号补充） */
+.muted { color: var(--text-mute); }
 .feature-block-text strong { color: var(--accent-2); }
 
 .feature-note {

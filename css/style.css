@@ -1,18 +1,18 @@
 /* 新王觉醒 官网主样式 —— 由以下模块聚合（@import 必须置于文件最前）
  * 改样式请直接编辑对应模块文件，无需改动本文件。
  */
-@import url('base.css');
-@import url('nav.css');
-@import url('home.css');
-@import url('content.css');
-@import url('cards.css');
-@import url('base-db.css');
-@import url('set-db.css');
-@import url('rune-db.css');
-@import url('unique-db.css');
-@import url('magic-rare-db.css');
-@import url('crafted-db.css');
-@import url('sorceress.css');
-@import url('responsive.css');
-@import url('auth.css');
-@import url('bd-community.css');
+@import url('base.css?v=1.9.13');
+@import url('nav.css?v=1.9.13');
+@import url('home.css?v=1.9.13');
+@import url('content.css?v=1.9.13');
+@import url('cards.css?v=1.9.13');
+@import url('base-db.css?v=1.9.13');
+@import url('set-db.css?v=1.9.13');
+@import url('rune-db.css?v=1.9.13');
+@import url('unique-db.css?v=1.9.13');
+@import url('magic-rare-db.css?v=1.9.13');
+@import url('crafted-db.css?v=1.9.13');
+@import url('sorceress.css?v=1.9.13');
+@import url('responsive.css?v=1.9.13');
+@import url('auth.css?v=1.9.13');
+@import url('bd-community.css?v=1.9.13');

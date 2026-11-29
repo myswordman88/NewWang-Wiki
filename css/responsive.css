@@ -41,7 +41,12 @@
   .nav-menu > li.has-dropdown.open > .dropdown { display: block; }
   .nav-menu > li.has-dropdown.open > a { color: var(--accent-light); }
 
-  .hero-meta { gap: 0.8rem; }
+  .hero-vers { display: flex; flex-direction: column; align-items: center; gap: 0.9rem; }
+  .hero-ver { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5rem; }
+  .hero-meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.7rem; margin: 0; }
+
+  .notice { margin-top: 2rem; padding: 1rem 1.1rem 1.05rem; }
+  .notice-main { font-size: 0.98rem; }
 }
 
 @media (max-width: 420px) {

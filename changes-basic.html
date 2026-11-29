@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Noto+Serif+SC:wght@600;700;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/style.css?v=1.9.13" />
 </head>
 <body>
   <a class="skip-link" href="#main">跳到主要内容</a>
@@ -137,7 +137,7 @@
             </div>
 </details></div>
 
-            <details class="fold-card changes-step"><summary class="fold-card-head"><span class="fold-card-title">3. 佣兵加强 &amp; 佣兵全装备</span><span class="fold-chevron"></span></summary>
+            <details class="fold-card changes-step"><summary class="fold-card-head"><span class="fold-card-title">3. 佣兵加强 &amp; 佣兵全装备 &amp; 多佣兵系统</span><span class="fold-chevron"></span></summary>
 <div class="fold-card-body">
               <ul class="feature-list">
                 <li>佣兵现在可以装备<strong>手套 / 腰带 / 鞋子 / 戒指×2 / 项链</strong>。</li>
@@ -149,6 +149,7 @@
                 <li><strong>第二幕 枪兵米山：</strong>地狱提供「庇护灵气」（等级 18）。</li>
                 <li><strong>第三幕 铁狼法师：</strong>噩梦提供「火抗灵气」/「冰抗灵气」/「电抗灵气」（等级 8 / 18），地狱提供「拯救灵气」（等级 12）；另为测试需要，噩梦和地狱铁狼均携带被动技能「钢铁之肤」。</li>
                 <li><strong>第五幕 野蛮人：</strong>噩梦提供「力量灵气」/「活力灵气」/「圣火灵气」（等级 8 / 18），地狱提供「圣电灵气」（等级 18）。</li>
+                <li><strong>多佣兵系统：</strong>依赖「新王觉醒」预安装插件「MultiMercenary」（作者：yinyin333333），可同时携带多名佣兵；该插件标注「P」级、不建议自行配置，详细说明待完善。</li>
               </ul>
                             
               <div class="fig-row two">
@@ -195,10 +196,11 @@
           <h3 class="feature-section-title">3.1.2 界面和外观改动一览</h3>
 
           <div class="feature-subsection">
-            <details class="fold-card changes-step"><summary class="fold-card-head"><span class="fold-card-title">1. 角色 UI（关底 Boss 连战）</span><span class="fold-chevron"></span></summary>
+            <details class="fold-card changes-step"><summary class="fold-card-head"><span class="fold-card-title">1. 角色 UI（功能面板 / 迷你血条）</span><span class="fold-chevron"></span></summary>
 <div class="fold-card-body">
               <ul class="feature-list">
                 
+                <li><strong>「新增功能」入口：</strong>点击玩家面板「血瓶」右下方的小按钮，即可打开「功能面板」，几乎所有「新王觉醒」新增的功能都可以在这里开启或关闭。</li>
                 <li>增加<strong>迷你血条</strong>功能（点击闪光的戒指开启或关闭）。</li>
               </ul>
                <div class="fig-row two">
@@ -258,9 +260,15 @@
             </div>
 </details>
 
-            <details class="fold-card changes-step"><summary class="fold-card-head"><span class="fold-card-title">4. 系统 UI</span><span class="fold-chevron"></span></summary>
+            <details class="fold-card changes-step"><summary class="fold-card-head"><span class="fold-card-title">4. 系统 UI（界面重绘）</span><span class="fold-chevron"></span></summary>
 <div class="fold-card-body">
-              <p class="feature-block-text">自动跳过开场暴雪的 LOGO 动画。</p>
+              <ul class="feature-list">
+                <li>自动跳过开场暴雪的 LOGO 动画。</li>
+                <li>移植「魔王降临」Mod 中的<strong>技能树 UI</strong>。</li>
+                <li>移植「魔王降临」Mod 中的<strong>【暗黑助手】与【技能预览】UI</strong>（暂未填写内容）。</li>
+                <li>移除两侧「装饰用铰链」，并将「仓库面板」与「物品栏面板」向两侧移动，确保框体能完美支持更多分辨率。</li>
+                <li>调整「角色选择界面」的按钮，以更好适配 D2RLoader 的控件。</li>
+              </ul>
             </div>
 </details>
           </div>
@@ -308,9 +316,12 @@
             <details class="fold-card changes-step"><summary class="fold-card-head"><span class="fold-card-title">1. 角色数值改动</span><span class="fold-chevron"></span></summary>
 <div class="fold-card-body">
               <ul class="feature-list">
-                <li>角色每提升一级获得的<strong>属性点数从 5 点提升为 10 点</strong>。</li>
+                <li>所有职业的<strong>等级上限</strong>从 <strong class="feature-stat">99</strong> 级上调至 <strong class="feature-stat">127</strong> 级。</li>
+                <li>所有<strong>佣兵</strong>的等级上限从 <strong class="feature-stat">99</strong> 级上调至 <strong class="feature-stat">127</strong> 级。</li>
+                <li>角色每提升一级获得的<strong>属性点数从 5 点提升为 8 点</strong>。</li>
                 <li>角色每提升一级获得的<strong>技能点数从 1 点提升为 2 点</strong>。</li>
-                <li>跑动时耐力消耗速度减半。</li>
+                <li>跑动时<strong>不再消耗耐力</strong>（耐力已改为「精魂」，见 3.1.4.7）。</li>
+                <li>「能量」统一改名为<strong>「智力」</strong>；「精力」统一改名为<strong>「精魂」</strong>。</li>
               </ul>
             </div>
 </details>
@@ -320,7 +331,67 @@
               <ul class="feature-list">
                 <li>回城书 / 鉴定书 的堆叠数量上限从 <strong class="feature-stat">20</strong> 提升至 <strong class="feature-stat">200</strong>；NPC 处贩卖的基础堆叠数量也大幅提升。</li>
                 <li>钥匙的堆叠数量上限从 <strong class="feature-stat">12</strong> 提升至 <strong class="feature-stat">200</strong>。</li>
+                <li>阿卡拉以跳楼价贩卖<strong>「赦免徽章」</strong>（洗点道具）——考虑到之前介绍的「无限洗点」需要加命令行参数，虽然方便但略有门槛，此处再给一个毫无门槛的洗点方式方便新人。</li>
+                <li>所有职业使用血瓶 / 蓝瓶的<strong>回复加成取消</strong>，回复量增加 <strong class="feature-stat">100%</strong>，回复时间统一为血瓶 <strong class="feature-stat">8</strong> 秒、蓝瓶 <strong class="feature-stat">5</strong> 秒。</li>
+                <li>血瓶回复量从 30 / 60 / 100 / 180 / 320 增加为 <strong class="feature-stat">45 / 90 / 200 / 360 / 800</strong>；蓝瓶回复量从 20 / 40 / 80 / 150 / 250 增加为 <strong class="feature-stat">30 / 60 / 160 / 300 / 700</strong>。</li>
+                <li>噩梦和地狱难度的关底 Boss 均有几率掉落<strong>【属性药水】</strong>和<strong>【技能之书】</strong>：属性药水使用后获得 5 点属性点数（力量 / 敏捷 / 体力 / 智力），使用上限 <strong class="feature-stat">100</strong> 次；技能之书使用后获得 1 点技能点数，使用上限 <strong class="feature-stat">50</strong> 次。</li>
               </ul>
+
+              <details class="fold-card awaken-sub"><summary class="fold-card-head"><span class="fold-card-title">药剂回复改动 + 20 种全新「战斗药剂」</span><span class="fold-chevron"></span></summary>
+<div class="fold-card-body">
+                <ul class="feature-list">
+                  <li>游戏中 5 种「生命回复药剂」和「法力回复药剂」在<strong>噩梦难度</strong>回复效果提升 <strong class="feature-stat">100%</strong>，<strong>地狱难度</strong>提升 <strong class="feature-stat">200%</strong>。</li>
+                  <li>「全面回复药剂」瞬间回复的生命值和法力值从 <strong class="feature-stat">100%</strong> 降低至 <strong class="feature-stat">60%</strong>。</li>
+                </ul>
+                <div class="feature-note"><strong>作者的话：</strong>「全面回复药剂」的回复能力过于变态，本意其实想删除，但是估计大多玩家习惯了很难改，所以先适当削弱下。</div>
+                <p class="feature-block-text">全新<strong>「战斗药剂」</strong>加入，均在 NPC <strong>阿卡拉</strong>处以高价贩卖，效果均持续 <strong class="feature-stat">600</strong> 秒：</p>
+                <table class="feature-table">
+                  <thead><tr><th>药剂</th><th>效果</th><th>药剂</th><th>效果</th></tr></thead>
+                  <tbody>
+                    <tr><td>力量药剂</td><td>增加 50 点力量</td><td>石肤药剂</td><td>增加 50% 防御和 10% 物理抗性</td></tr>
+                    <tr><td>敏捷药剂</td><td>增加 50 点敏捷</td><td>火抗药剂</td><td>提升 25% 火焰抗性和 3% 最大火焰抗性</td></tr>
+                    <tr><td>体能药剂</td><td>增加 50 点体能</td><td>冰抗药剂</td><td>提升 25% 冰寒抗性和 3% 最大冰寒抗性</td></tr>
+                    <tr><td>智力药剂</td><td>增加 50 点智力</td><td>电抗药剂</td><td>提升 25% 闪电抗性和 3% 最大闪电抗性</td></tr>
+                    <tr><td>烈火药剂</td><td>攻击附加 50 点火焰伤害</td><td>毒抗药剂</td><td>提升 25% 毒素抗性和 3% 最大毒素抗性</td></tr>
+                    <tr><td>冰寒药剂</td><td>攻击附加 40 点冰寒伤害（4 秒）</td><td>寻宝药剂</td><td>提升 60% 金币获取和 30% 魔法装备获取</td></tr>
+                    <tr><td>雷电药剂</td><td>攻击附加 50 点闪电伤害</td><td>迅捷药剂</td><td>提升 25% 移动速度和 10% 攻击 / 施法速度</td></tr>
+                    <tr><td>剧毒药剂</td><td>攻击附加 500 点毒素伤害（4 秒）</td><td>冥思药剂</td><td>提升 100% 额外法力值回复</td></tr>
+                    <tr><td>蛮力药剂</td><td>增加 30 点物理伤害和 25% 攻击速度</td><td>再生药剂</td><td>每秒回复 10 点生命值</td></tr>
+                    <tr><td>巨人药剂</td><td>增加 10% 最大生命值</td><td>奥术药剂</td><td>增加 10% 最大法力值</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              </details>
+
+              <details class="fold-card awaken-sub"><summary class="fold-card-head"><span class="fold-card-title">「打孔器」相关改动（初级 / 高级）</span><span class="fold-chevron"></span></summary>
+<div class="fold-card-body">
+                <p class="feature-block-text">现在游戏中有两种「打孔器」：<strong>「初级打孔器」</strong>与<strong>「高级打孔器」</strong>。</p>
+                <ul class="feature-list">
+                  <li><strong>初级打孔器：</strong>可为「劣质」/「普通」/「超强」品质的武器 / 防具打孔，至多可将孔数增加至该底材支持的孔数上限。</li>
+                  <li>初级打孔器打孔公式不变，每次使用一个与装备合成即可 <strong class="feature-stat">+1</strong> 孔数。</li>
+                  <li>初级打孔器现在<strong>全局掉落</strong>，且掉率大幅增加。</li>
+                  <li>初级打孔器的<strong>「等级需求惩罚」降低</strong>：</li>
+                </ul>
+                <table class="feature-table">
+                  <thead><tr><th>孔数变化</th><th>当前等级需求惩罚</th><th>原等级需求惩罚</th></tr></thead>
+                  <tbody>
+                    <tr><td>0 → 1 孔</td><td>无惩罚</td><td>+1</td></tr>
+                    <tr><td>1 → 2 孔</td><td>+1</td><td>+2</td></tr>
+                    <tr><td>2 → 3 孔</td><td>+2</td><td>+3</td></tr>
+                    <tr><td>3 → 4 孔</td><td>+3</td><td>+4</td></tr>
+                    <tr><td>4 → 5 孔</td><td>+4</td><td>+5</td></tr>
+                    <tr><td>5 → 6 孔</td><td>+5</td><td>+6</td></tr>
+                  </tbody>
+                </table>
+                <div class="feature-note"><strong>作者的话：</strong>此改动核心目标为降低前中期制作「符文之语」的难度，等级惩罚是为了确保天然「高孔装备」仍略有优势；基于两种打孔器分割开结合「高级打孔器」功能大幅度削弱，也就无需严格控制「初级打孔器」的掉率，确保前中期可以轻松获得孔数正确的底材。但极品底材由于「超强品质」装备增加了随机词条，获取难度可能高于原版。</div>
+                <ul class="feature-list">
+                  <li><strong>高级打孔器：</strong>可为「魔法」/「稀有」/「套装」/「暗金」/「手工」品质的武器 / 防具 / 饰品打孔。</li>
+                  <li>高级打孔器<strong>只能给「无孔」</strong>的装备打孔，随机打 <strong class="feature-stat">1~2</strong> 个孔。</li>
+                  <li>高级打孔器打孔<strong>没有「等级需求」惩罚</strong>。</li>
+                </ul>
+                <div class="feature-note"><strong>作者的话：</strong>此改动的核心目标为削弱之前版本中高品质装备打满孔镶嵌暗金珠获得超高收益的问题，以及限制 D2RLoader 启动器 + 插件提供的诸如「暗金装备镶嵌符文之语」的变态功能。需要注意的是，此变态功能我非常喜欢，未来会通过「腐化系统」（即流放之路中的瓦）来让高品质装备获得更多孔数，从而获得更强的可能性。</div>
+              </div>
+              </details>
             </div>
 </details>
 
@@ -328,21 +399,76 @@
 <div class="fold-card-body">
               <ul class="feature-list">
                 <li>所有投掷武器的初始数量和堆叠上限从 <strong class="feature-stat">200</strong> 提升至 <strong class="feature-stat">500</strong>。</li>
+                <li>游戏中的<strong>飞镖 / 飞斧 / 飞刀</strong>（包括「箭袋」）自带 <strong class="feature-stat">100%</strong> 不消耗数量 的词条。</li>
                 <li>现在所有<strong>项链</strong>都可以打 1 个孔（镶嵌时视为「盾牌」）；所有<strong>戒指</strong>都可以打 1 个孔（镶嵌时视为「武器」）。</li>
                 <li>现在所有<strong>手套</strong>可以打 1~4（关联装备等级）个孔（视为「武器」）；所有<strong>腰带</strong>可以打 1~2 个孔（视为「防具」）；所有<strong>鞋子</strong>可以打 1~4 个孔（视为「防具」）。</li>
+                <li>删除所有<strong>「暗金」「套装」</strong>装备上的「永不损毁」词条，以确保它们也能无形化。</li>
+                <li>所有类型的<strong>「弓」「弩」和「幻化之刃」</strong>现在均有「无形品质」。</li>
                 <li>咒符（背包里的板板）现在拥有<strong>稀有品质</strong>。</li>
-                <li>阿卡拉以跳楼价贩卖「赦免徽章」（洗点道具）——考虑到之前「无限洗点」需要加命令行参数略有门槛，此处再给一个毫无门槛的洗点方式方便新人。</li>
-                <li><strong>全新箭袋制作：</strong>现在「箭袋」作为一种装备，也拥有魔法 / 稀有 / 暗金 / 套装品质（暗金和套装品质箭袋暂未实装）；所有箭袋附带 100% 不消耗箭矢的词条；根据物品等级可打 1 / 2 / 3 个孔。</li>
+                <li><strong>全新箭袋制作：</strong>「箭袋」作为一种装备，也拥有魔法 / 稀有 / 暗金 / 套装品质（暗金和套装品质箭袋暂未实装）；所有箭袋附带 100% 不消耗箭矢的词条；根据物品等级可打 1 / 2 / 3 个孔（镶嵌时视作武器）；支持 StaffMod，即可能出现 + 某个亚马逊技能等级的词条；可正常锻造与洗锻造潜能，基础「锻造潜能」为 <strong class="feature-stat">25 ~ 65</strong> 点。</li>
+                <li><strong>暗金珠宝池「彩虹刻面」新增四款珠宝：</strong>「魔法 1」附加 30~40 点魔法伤害 / 敌人魔法抗性降低 3%~5% / 魔法技能伤害 +3%~5% / 升级时释放闪电新星；「魔法 2」同前三条，触发改为死亡时释放闪电新星；「物理 1」附加 10~20 点物理伤害 / 敌人物理抗性降低 3%~5% / 伤害增强 +30%~50% / 升级时释放闪电新星；「物理 2」同前三条，触发改为死亡时释放闪电新星。<span class="muted">（「物理珠」被迫给魔法伤害，是为了避免成为 BUG 珠导致伤害增强 % 无效化。）</span></li>
               </ul>
+
+              <details class="fold-card awaken-sub"><summary class="fold-card-head"><span class="fold-card-title">魔法 / 稀有「箭袋」可出现的词条</span><span class="fold-chevron"></span></summary>
+<div class="fold-card-body">
+                <div class="feature-grid-2" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;">
+                  <div>
+                    <p class="feature-block-text"><strong>前缀</strong></p>
+                    <ul class="feature-list">
+                      <li>+ 伤害 %</li>
+                      <li>+ 攻击准确率 / 攻击准确率 %</li>
+                      <li>+ 亚马逊技能等级</li>
+                      <li>+ 对恶魔准确率 / 伤害 %</li>
+                      <li>+ 对亡灵准确率 / 伤害 %</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <p class="feature-block-text"><strong>后缀</strong></p>
+                    <ul class="feature-list">
+                      <li>+ 攻击速度</li>
+                      <li>+ 火焰 / 冰冷 / 闪电 / 毒素 伤害</li>
+                      <li>+ 最小 / 最大 伤害</li>
+                      <li>+ 敏捷 / 力量</li>
+                      <li>+ 生命偷取 / 法力偷取</li>
+                      <li>+「穿刺攻击」</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              </details>
+
+              <details class="fold-card awaken-sub"><summary class="fold-card-head"><span class="fold-card-title">「破免词条」显示与数值改动</span><span class="fold-chevron"></span></summary>
+<div class="fold-card-body">
+                <ul class="feature-list">
+                  <li>现在所有的<strong>「破免」词条会显示出具体的破免数值</strong>。<span class="muted">（例：破除怪物的毒素免疫 150%，表示能将 150% 以内的毒素免疫怪的抗性强行降至 95%。）</span></li>
+                  <li>所有<strong>「基础破免板」</strong>的破免数值下调至 <strong class="feature-stat">150%</strong>（原为 300%）。</li>
+                  <li>所有<strong>「升级破免板」</strong>的破免数值下调至 <strong class="feature-stat">180% ~ 200%</strong>（原为 300%）。</li>
+                  <li>现在所有的「破免词条」可以通过配方提升「破免数值」：对应词条的咒符 + 1 个「元素精华」+ 3 个对应的「完美宝石」= 该词条数值 <strong class="feature-stat">+6% ~ 10%</strong>（火 = 红宝石 / 冰 = 蓝宝石 / 电 = 黄宝石 / 毒 = 绿宝石 / 物理 = 钻石 / 魔法 = 紫宝石）。</li>
+                  <li><strong>「元素精华」获取途径：</strong>关底 Boss 和使者有极小概率掉落；「地狱猎场」和「王者之殿」中的怪物 / Boss 有小概率 / 中等概率掉落。</li>
+                </ul>
+              </div>
+              </details>
+
+              <details class="fold-card awaken-sub"><summary class="fold-card-head"><span class="fold-card-title">新增物品「混沌破免遗物」（巨型咒符）</span><span class="fold-chevron"></span></summary>
+<div class="fold-card-body">
+                <ul class="feature-list">
+                  <li><strong>物品类型：</strong>2×3 共占用 6 个格子的巨型咒符（必须放在咒符物品栏以生效）。</li>
+                  <li><strong>获取方式：</strong>「地狱猎场」和「王者之殿」中的 Boss 有小概率掉落（1PP 下综合爆率约为 <strong class="feature-stat">5%</strong>）。</li>
+                  <li><strong>物品属性：</strong>只有一条属性——还可继承「X」次属性，<strong class="feature-stat">X = 1 ~ 6</strong>。</li>
+                  <li><strong>物品定位：</strong>多属性破免合并咒符。</li>
+                  <li><strong>使用方法：</strong>「混沌破免遗物」+ 任意「未升级的破免板」= 「混沌破免遗物」消耗 1 次继承次数，获得相应破免属性和抗性惩罚；可选择同一种元素破免属性继承多次。</li>
+                </ul>
+              </div>
+              </details>
             </div>
 </details>
 
             <details class="fold-card changes-step"><summary class="fold-card-head"><span class="fold-card-title">4. 技能改动</span><span class="fold-chevron"></span></summary>
 <div class="fold-card-body">
               <ul class="feature-list">
+                <li><strong>通用改动：</strong>诅咒和祭坛祝福<strong>不再互相抵消</strong>，且祭坛祝福现在可以<strong>叠加</strong>。</li>
+                <li><strong>通用改动：</strong>现在城镇内可使用技能「传送术」；所有角色出生自带一个传送技能「失落的传送术」，初始消耗 20 点法力，冷却 10 秒，每提升 10 级冷却减少 1 秒。</li>
                 <li><strong>德鲁伊</strong>在变形状态下可使用本职业所有技能及「传送术」。</li>
-                <li>所有「箭袋」支持 StaffMod，即可能出现 + 某个亚马逊技能等级的词条。</li>
-                <li>通用改动：现在城镇内可使用技能「传送术」；所有角色出生自带一个传送技能「失落的传送术」，初始消耗 20 点法力，冷却 10 秒，每提升 10 级冷却减少 1 秒。</li>
                 <li><strong>术士：</strong>「死亡印记」传送的恶魔数量上限从 3 增至 25；「血沸」触发的恶魔数量上限从 3 增至 25；召唤的「恶魔仆从」头像可正确堆叠显示；召唤恶魔上限为 3 只 + 1 只 / 每 5 点「恶魔专精」等级；适当提高束缚恶魔成功几率（基本几率约 +100%），且洗点时不会消失。</li>
               </ul>
             </div>
@@ -351,32 +477,159 @@
             <details class="fold-card changes-step"><summary class="fold-card-head"><span class="fold-card-title">5. 掉落改动</span><span class="fold-chevron"></span></summary>
 <div class="fold-card-body">
               <ul class="feature-list">
-                <li>装备掉落：全局暗金染色率提高（约 +100%）；全局稀有染色率提高（约 +50%）；全局超强装备掉率提高（约 +100%）。</li>
-                <li>符文掉落：符文全局掉率增加 <strong class="feature-stat">25%</strong>（原刷一局牛场期望 4 个，现期望 5 个）；全面调整各符文爆率分布，大幅提高高级符文掉率（#24~#33 约 10 倍左右，略低于「王者归来」）。</li>
-                <li>物品掉落：红门钥匙掉落几率提高 <strong class="feature-stat">100%</strong>。</li>
-                <li>Boss 掉落：所有关底 Boss <strong>永久首杀掉落</strong>；噩梦及以上难度的关底 Boss 均有几率掉落「打孔器」；综合掉率约噩梦 1.74% / 地狱 3.45%（Roll 7 次）；「属性药水」和「技能之书」掉率等同于「打孔器」。</li>
-                <li>终局掉落：所有「世界之石的碎片」全局爆率提升 <strong class="feature-stat">200%</strong>（即原来 3 倍）；「恐怖使者」额外掉落「打孔器」与终局野蛮人召唤材料（塔力克的痛苦 / 科里克的痛楚 / 马道克的愤怒 / 布尔凯索的噩梦 / 沃鲁斯克的终结）。</li>
+                <li><strong>装备掉落：</strong>全局暗金染色率提高（约 +100%）；全局稀有染色率提高（约 +50%）；全局超强装备掉率提高（约 +100%）。</li>
+                <li><strong>物品掉落：</strong>红门钥匙掉落几率提高 <strong class="feature-stat">100%</strong>，随后再次增加 <strong class="feature-stat">600%</strong>（相当于原版的 12 倍）；并且<strong>女伯爵 / 召唤师 / 尼拉赛克</strong>可以掉落所有种类的钥匙。</li>
+                <li><strong>箭矢替换：</strong>原版的弓矢和弩箭不再掉落，现在掉落的是新版（带 100% 不消耗数量）的弓矢和弩箭；NPC（例如恰西）也不再贩卖原版箭矢，只贩卖新版的。</li>
+                <li><strong>Boss 掉落：</strong>所有关底 Boss <strong>永久首杀掉落</strong>；噩梦及以上难度的关底 Boss 均有几率掉落「打孔器」——噩梦单次 Roll 约 1/400、共 Roll 7 次，综合约 <strong class="feature-stat">1.74%</strong>；地狱单次 Roll 约 1/120、共 Roll 7 次，综合约 <strong class="feature-stat">3.45%</strong>；「属性药水」和「技能之书」掉率等同于「打孔器」。</li>
+                <li><strong>首杀常驻：</strong>安达利尔 / 都瑞尔 / 墨菲斯托 / 迪亚波罗 / 巴尔每次击杀的掉落均与首杀相同。</li>
+                <li><strong>终局掉落：</strong>所有「世界之石的碎片」全局爆率提升 <strong class="feature-stat">200%</strong>（即原来 3 倍）；「恐怖使者」额外掉落「打孔器」与终局野蛮人召唤材料（塔力克的痛苦 / 科里克的痛楚 / 马道克的愤怒 / 布尔凯索的噩梦 / 沃鲁斯克的终结）。</li>
+                <li>「泰瑞尔之力」和「圣堂骑士之力」的掉落比例从 1：8 上调至 <strong class="feature-stat">1：3</strong>；「破免护符」的掉率相比原版（3.2.92777）官方数据提升 <strong class="feature-stat">100%</strong>。</li>
+                <li><strong>符文掉落：</strong>符文全局掉率增加 <strong class="feature-stat">25%</strong>（原刷一局牛场期望 4 个，现期望 5 个）；全面重新调整符文掉落占比，大幅提高高级符文掉率（#24~#33 约 10 倍左右，略低于「王者归来」）。</li>
               </ul>
+
+              <details class="fold-card awaken-sub"><summary class="fold-card-head"><span class="fold-card-title">符文掉落占比对照表（R01 ~ R33）</span><span class="fold-chevron"></span></summary>
+<div class="fold-card-body">
+                <table class="feature-table">
+                  <thead><tr><th>符文</th><th>原版占比</th><th>「新王觉醒」占比</th><th>比例修正</th></tr></thead>
+                  <tbody>
+                    <tr><td>R01</td><td>2.306%</td><td>0.764%</td><td>-66.9%</td></tr>
+                    <tr><td>R02</td><td>1.537%</td><td>0.509%</td><td>-66.9%</td></tr>
+                    <tr><td>R03</td><td>5.764%</td><td>1.910%</td><td>-66.9%</td></tr>
+                    <tr><td>R04</td><td>3.843%</td><td>1.273%</td><td>-66.9%</td></tr>
+                    <tr><td>R05</td><td>8.070%</td><td>2.674%</td><td>-66.9%</td></tr>
+                    <tr><td>R06</td><td>5.380%</td><td>1.783%</td><td>-66.9%</td></tr>
+                    <tr><td>R07</td><td>11.528%</td><td>5.093%</td><td>-55.8%</td></tr>
+                    <tr><td>R08</td><td>7.686%</td><td>3.820%</td><td>-50.3%</td></tr>
+                    <tr><td>R09</td><td>11.528%</td><td>7.428%</td><td>-35.6%</td></tr>
+                    <tr><td>R10</td><td>7.686%</td><td>5.942%</td><td>-22.7%</td></tr>
+                    <tr><td>R11</td><td>8.908%</td><td>8.508%</td><td>-4.5%</td></tr>
+                    <tr><td>R12</td><td>5.939%</td><td>7.090%</td><td>+19.4%</td></tr>
+                    <tr><td>R13</td><td>5.345%</td><td>8.319%</td><td>+55.6%</td></tr>
+                    <tr><td>R14</td><td>3.563%</td><td>6.239%</td><td>+75.1%</td></tr>
+                    <tr><td>R15</td><td>2.969%</td><td>6.817%</td><td>+129.6%</td></tr>
+                    <tr><td>R16</td><td>1.980%</td><td>5.454%</td><td>+175.5%</td></tr>
+                    <tr><td>R17</td><td>1.567%</td><td>4.908%</td><td>+213.2%</td></tr>
+                    <tr><td>R18</td><td>1.045%</td><td>4.090%</td><td>+291.5%</td></tr>
+                    <tr><td>R19</td><td>0.805%</td><td>3.443%</td><td>+327.5%</td></tr>
+                    <tr><td>R20</td><td>0.537%</td><td>3.213%</td><td>+498.4%</td></tr>
+                    <tr><td>R21</td><td>0.408%</td><td>1.860%</td><td>+355.6%</td></tr>
+                    <tr><td>R22</td><td>0.272%</td><td>1.736%</td><td>+537.8%</td></tr>
+                    <tr><td>R23</td><td>0.278%</td><td>1.307%</td><td>+370.7%</td></tr>
+                    <tr><td>R24</td><td>0.185%</td><td>1.220%</td><td>+558.9%</td></tr>
+                    <tr><td>R25</td><td>0.196%</td><td>0.942%</td><td>+381.2%</td></tr>
+                    <tr><td>R26</td><td>0.131%</td><td>0.879%</td><td>+573.7%</td></tr>
+                    <tr><td>R27</td><td>0.137%</td><td>0.672%</td><td>+388.8%</td></tr>
+                    <tr><td>R28</td><td>0.092%</td><td>0.582%</td><td>+535.4%</td></tr>
+                    <tr><td>R29</td><td>0.102%</td><td>0.502%</td><td>+393.9%</td></tr>
+                    <tr><td>R30</td><td>0.068%</td><td>0.402%</td><td>+492.7%</td></tr>
+                    <tr><td>R31</td><td>0.076%</td><td>0.301%</td><td>+298.1%</td></tr>
+                    <tr><td>R32</td><td>0.050%</td><td>0.201%</td><td>+298.1%</td></tr>
+                    <tr><td>R33</td><td>0.019%</td><td>0.116%</td><td>+499.4%</td></tr>
+                  </tbody>
+                </table>
+                <div class="feature-note">「比例修正」为「新王觉醒」占比相对原版的增减幅度；低级符文占比下调、高级符文占比大幅上调，整体掉落总量另受「全局掉率 +25%」影响。</div>
+              </div>
+              </details>
             </div>
 </details>
 
             <details class="fold-card changes-step"><summary class="fold-card-head"><span class="fold-card-title">6. 怪物 / 难度改动</span><span class="fold-chevron"></span></summary>
 <div class="fold-card-body">
               <ul class="feature-list">
-                <li>地狱难度下所有地图精英怪的数量上限提高 <strong class="feature-stat">100%</strong>。</li>
+                <li><strong>抗性：</strong>地狱难度怪物抗性降低至 100 以下，即<strong>非精英怪物不再免疫任何元素伤害</strong>。</li>
+                <li><strong>血量：</strong>噩梦难度怪物血量下降 <strong class="feature-stat">10%</strong>，地狱难度怪物血量下降 <strong class="feature-stat">20%</strong>。</li>
+                <li><strong>怪物密度：</strong>普通难度增加 100%（即原来 2 倍）；噩梦难度增加 200%（即原来 3 倍）；地狱难度增加 300%（即原来 4 倍）。</li>
+                <li>地狱难度下所有地图<strong>精英怪的数量上限提高 100%</strong>。</li>
+                <li><strong>终局改动：</strong>恐怖地带击杀精英怪获得充能的几率从 2% 提升至 <strong class="feature-stat">6%</strong>；每只怪物消耗充能升级为「恐惧使者」的几率从 1% 提升至 <strong class="feature-stat">3%</strong>；「恐惧使者」NoDrop 几率从 23899 减少至 5899（破免板掉率从 1/240 提升至 1/60，至少需 4 级或以上恐惧使者才掉落）；目测刷取破免大板效率提升 60~80 倍。</li>
+                <li><strong>BOSS 系统改动：</strong>曾在「魔王降临」大受好评的「BOSS 连战」系统更新升级后全面回归，详见 3.1.1 第 4 节。</li>
               </ul>
+
+              <details class="fold-card awaken-sub"><summary class="fold-card-head"><span class="fold-card-title">难度调整 · 抗性惩罚与「终极恶魔首领」强度</span><span class="fold-chevron"></span></summary>
+<div class="fold-card-body">
+                <table class="feature-table">
+                  <thead><tr><th>项目</th><th>普通</th><th>噩梦</th><th>地狱</th></tr></thead>
+                  <tbody>
+                    <tr><td>所有抗性惩罚</td><td>—</td><td>-60%（原 -40%）</td><td>-150%（原 -100%）</td></tr>
+                    <tr><td>死亡经验损失</td><td>—</td><td>2%（原 5%）</td><td>5%（原 10%）</td></tr>
+                    <tr><td>玩家对「终极恶魔首领」伤害</td><td>100%</td><td>90%</td><td>80%</td></tr>
+                    <tr><td>「终极恶魔首领」对玩家伤害</td><td>100%</td><td>110%</td><td>120%</td></tr>
+                    <tr><td>「终极恶魔首领」对佣兵伤害</td><td>150%（原 200%）</td><td>150%（原 200%）</td><td>150%（原 200%）</td></tr>
+                    <tr><td>「终极恶魔首领」对召唤物伤害</td><td>200%（原 400%）</td><td>200%（原 400%）</td><td>200%（原 400%）</td></tr>
+                  </tbody>
+                </table>
+                <div class="feature-note"><strong>作者的话：</strong>由于「新王觉醒」大幅增加了装备上的孔数上限以及背包中能容纳的咒符数量，加上「锻造系统」和即将上线的「强化系统」，导致角色的属性比原版提高很多；而怪物的属性受制于暗黑 2 引擎的陈旧有着很低的上限，无法同步膨胀，因此在制作过程中会同步调整难度系数，尽量保证游戏体验在正常范围波动。</div>
+              </div>
+              </details>
             </div>
 </details>
 
             <details class="fold-card changes-step"><summary class="fold-card-head"><span class="fold-card-title">7. 其他改动</span><span class="fold-chevron"></span></summary>
 <div class="fold-card-body">
               <ul class="feature-list">
-                <li><strong>怪物密度：</strong>普通难度增加 100%（即原来 2 倍）；噩梦难度增加 200%（即原来 3 倍）；地狱难度增加 300%（即原来 4 倍）。</li>
-                <li><strong>终局改动：</strong>恐怖地带击杀精英怪获得充能的几率从 2% 提升至 6%；每只怪物消耗充能升级为「恐惧使者」的几率从 1% 提升至 3%；「恐惧使者」NoDrop 几率从 23899 减少至 5899（破免板掉率从 1/240 提升至 1/60，至少需 4 级或以上恐惧使者才掉落）；目测刷取破免大板效率提升 60~80 倍。</li>
                 <li>召唤「超级大菠萝」的方式增加：现在除贩卖「乔丹之石」外，也可贩卖「30~33 号符文」召唤超级大菠萝。</li>
-                <li><strong>药剂与杂项：</strong>所有职业使用血瓶 / 蓝瓶的回复加成取消，回复量增加 100%，回复时间统一为血瓶 8 秒、蓝瓶 5 秒；血瓶回复量从 30/60/100/180/320 增加为 45/90/200/360/800；蓝瓶回复量从 20/40/80/150/250 增加为 30/60/160/300/700；所有职业耐力值不再受体力值加成，升级后不再增加耐力值，NPC 不再售卖体力药剂；回城书和辨识书最大堆叠从 20 增加为 100；关底 Boss 首杀常驻（安达利尔 / 都瑞尔 / 墨菲斯托 / 迪亚波罗 / 巴尔每次击杀掉落均与首杀相同）。</li>
-                <li><strong>游戏物品：</strong>现在游戏中所有装备均可打孔并镶嵌宝石或符文；腰带最多 2 孔、手套和鞋子最多 4 孔；戒指和护身符最多 1 孔；噩梦和地狱难度关底 Boss 均有几率掉落「属性药水」和「技能之书」。</li>
-                <li><strong>属性药水：</strong>使用后获得 5 点属性点数（力量 / 敏捷 / 体力 / 智力），使用上限 100 次。<strong>技能之书：</strong>使用后获得 1 点技能点数，使用上限 100 次。</li>
+                <li>开启<strong>「全局光照」</strong>，所有黑乎乎的地图都变得无比敞亮。</li>
+                <li>NPC<strong>「安雅」</strong>售卖的武器数量翻倍。</li>
+                <li><strong>「使者」刷新机制</strong>更新至暴雪 3.2 版本的改动：被使者追杀的几率随地图完成度（即击杀的怪物占地图总怪物数的百分比）的提升而提升；出现被追杀的提示后，击杀精英怪会播放闪电动画，使者携带一群喽啰登场。本次更新在官方原版「使者刷新几率」的基础上大幅提升——仅以 5 级使者为例，原版几率约 0% ~ 2.3%，「新王觉醒」约 0% ~ 12.5%；且高阶使者的刷新率全面高于低阶使者，一旦升级至 5 阶使者，综合刷新效率约为 1 阶使者的 2 倍。</li>
+              </ul>
+
+              <details class="fold-card awaken-sub"><summary class="fold-card-head"><span class="fold-card-title">「耐力」相关改动（重要 · 已改为「精魂」）</span><span class="fold-chevron"></span></summary>
+<div class="fold-card-body">
+                <div class="feature-note"><strong>作者的话：</strong>对于「耐力」的改动思路是将其和奔跑脱钩，制作成一种全新的「战斗资源」——「精魂」（参考流放之路 2），用于开启「灵气」或装载「被动技能」（目前还未实装此效果），并与未来上线的「赋予技能」系统结合，让每个角色可以在允许的限制框架内学习其他职业的技能。</div>
+                <ul class="feature-list">
+                  <li>现在游戏中的<strong>「耐力」更名为「精魂」</strong>，界面上均显示为「精魂」。</li>
+                  <li>角色奔跑<strong>不再消耗</strong>「精魂」，等级和体力也无法增加「精魂」。</li>
+                  <li>词条「减缓耐力消耗」和「加快耐力回复」等相关耐力回复的词条均被<strong>屏蔽</strong>（此修改不追溯已有装备，仅影响后续获得的装备）。</li>
+                  <li>极个别「暗金」「套装」上的「增加耐力 / 基于角色等级」修改为<strong>「增加耐力（精魂）」</strong>（此词条可能会很有价值，留作他用）。</li>
+                  <li>涉及「耐力」的部分「强化卷轴」调整了数值，另一部分能强化但毫无作用（诸如增加耐力回复之类的）。</li>
+                  <li><span class="muted">【注】游戏中与「耐力」相关的内容较多，本次修改大概率有「漏网之鱼」，后续会慢慢修复。</span></li>
+                </ul>
+              </div>
+              </details>
+            </div>
+</details>
+
+            <details class="fold-card changes-step"><summary class="fold-card-head"><span class="fold-card-title">8. 数值改动</span><span class="fold-chevron"></span></summary>
+<div class="fold-card-body">
+              <p class="feature-block-text">「原有词条」上限大幅提高：</p>
+              <table class="feature-table">
+                <thead><tr><th>词条</th><th>新上限</th><th>原上限</th></tr></thead>
+                <tbody>
+                  <tr><td>+X% 伤害强化（EDMG）</td><td>1023%</td><td>511%</td></tr>
+                  <tr><td>+X 最小伤害（Min）</td><td>511</td><td>63</td></tr>
+                  <tr><td>+X 最大伤害（Max）</td><td>1023</td><td>127</td></tr>
+                  <tr><td>附加 X ~ X 伤害（EDEF）</td><td>511 ~ 1023</td><td>63 ~ 127</td></tr>
+                  <tr><td>附加 X ~ X 火焰伤害（FD）</td><td>4095 ~ 8191</td><td>255 ~ 511</td></tr>
+                  <tr><td>附加 X ~ X 闪电伤害（LD）</td><td>511 ~ 16383</td><td>63 ~ 1023</td></tr>
+                  <tr><td>附加 X ~ X 魔法伤害（MD）</td><td>4095 ~ 8191</td><td>255 ~ 511</td></tr>
+                  <tr><td>附加 X ~ X 冰霜伤害（CD）</td><td>4095 ~ 8191</td><td>255 ~ 511</td></tr>
+                  <tr><td>附加 X ~ X 毒素伤害（PD）</td><td>4095 ~ 8191</td><td>511 ~ 1023</td></tr>
+                  <tr><td>生命回复（LIFE REP）+X</td><td>3095</td><td>64</td></tr>
+                  <tr><td>生命上限提高（MAX LIFE）X%</td><td>155%</td><td>64%</td></tr>
+                  <tr><td>法力上限提高（MAX MANA）X%</td><td>155%</td><td>64%</td></tr>
+                  <tr><td>攻击者反伤：X 点</td><td>2047</td><td>127</td></tr>
+                  <tr><td>+X 击杀生命回复（LIFE EK）</td><td>255</td><td>127</td></tr>
+                  <tr><td>+X% 跑步 / 行走速度（FRW）</td><td>155%</td><td>107%</td></tr>
+                  <tr><td>攻击速度（IAS）+X%</td><td>155%</td><td>107%</td></tr>
+                  <tr><td>+X% 打击恢复（FHR）</td><td>155%</td><td>107%</td></tr>
+                  <tr><td>+X% 格挡速度（FBR）</td><td>155%</td><td>107%</td></tr>
+                  <tr><td>+X% 施法速度（FCR）</td><td>155%</td><td>107%</td></tr>
+                  <tr><td>伤害（DAM）+X</td><td>1947</td><td>511</td></tr>
+                  <tr><td>+X% 受损伤害转移至法力</td><td>155%</td><td>64%</td></tr>
+                  <tr><td>X% 准确率加成（AR）</td><td>723%</td><td>491%</td></tr>
+                  <tr><td>击中时怪物防御 -X</td><td>-255</td><td>-127</td></tr>
+                  <tr><td>攻击者受到 X 点电击伤害</td><td>4095</td><td>63</td></tr>
+                  <tr><td>+X 点踢击伤害</td><td>923</td><td>127</td></tr>
+                  <tr><td>+X 击杀法力恢复（MANA EK）</td><td>255</td><td>127</td></tr>
+                  <tr><td>+X 击杀恶魔生命恢复（DLK）</td><td>255</td><td>127</td></tr>
+                </tbody>
+              </table>
+              <p class="feature-block-text">「新增词条」：</p>
+              <ul class="feature-list">
+                <li>+X% 力量上限</li>
+                <li>+X% 敏捷上限</li>
+                <li>+X% 体力上限</li>
+                <li>+X% 智力上限</li>
+                <li>+X% 所有属性上限</li>
               </ul>
             </div>
 </details>
@@ -390,8 +643,8 @@
 
     <div id="site-footer"></div>
 
-  <script src="./js/shared.js" defer></script>
-  <script src="./js/main.js" defer></script>
+  <script src="./js/shared.js?v=1.9.13" defer></script>
+  <script src="./js/main.js?v=1.9.13" defer></script>
   
 </body>
 </html>

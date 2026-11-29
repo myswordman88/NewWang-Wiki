@@ -8,7 +8,7 @@
   "use strict";
 
   /* ===== 站点版本号（备份时只改这里，全站自动同步） ===== */
-  var SITE_VERSION = "1.9.12";
+  var SITE_VERSION = "1.9.13";
 
   /* ===== 导航数据 =====
      home  : 在 index.html（首页）中该链接使用的 href
@@ -45,7 +45,7 @@
       items: [
         { name: "基础改动", home: "changes-basic.html", other: "changes-basic.html" },
         { name: "觉醒系统", home: "changes-awaken.html", other: "changes-awaken.html" },
-        { name: "转职系统", home: "changes-class.html", other: "changes-class.html" },
+        { name: "升华系统", home: "changes-class.html", other: "changes-class.html" },
         { name: "合成配方", home: "changes-recipe.html", other: "changes-recipe.html" },
         { name: "新增物品", home: "items-new.html", other: "items-new.html" },
         { name: "终局玩法", home: "endgame.html", other: "endgame.html" },
@@ -279,9 +279,9 @@
     window.__authBooted = true;
     loadSeq([
       "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2",
-      "./js/config.js",
-      "./js/supabase-client.js",
-      "./js/auth.js"
+      "./js/config.js?v=" + SITE_VERSION,
+      "./js/supabase-client.js?v=" + SITE_VERSION,
+      "./js/auth.js?v=" + SITE_VERSION
     ]);
   }
 
